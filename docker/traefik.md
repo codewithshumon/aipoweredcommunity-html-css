@@ -1,0 +1,1 @@
+cat > /etc/dokploy/traefik/dynamic/aipoweredcommunity.yml 
