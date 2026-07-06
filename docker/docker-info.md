@@ -53,3 +53,58 @@ docker exec aipoweredcommunity ls /usr/share/nginx/html/
 sudo tail -50 /var/log/nginx/access.log
 sudo tail -50 /var/log/nginx/error.log
 ```
+
+---
+
+# Rebuild & Deploy (After Code Changes)
+
+```bash
+# On dev machine — build and push
+docker build --no-cache -t workshumon/aipoweredcommunity:latest .
+docker push workshumon/aipoweredcommunity:latest
+
+# On VPS — pull and restart
+cd /root/docker/aipoweredcommunity/
+docker compose pull
+docker compose up -d
+```
+
+---
+
+# Traefik Reverse Proxy (Dokploy)
+
+Since ~June 2025, Dokploy installed Traefik which took over ports 80/443. Nginx is no longer running.
+
+## Traefik config locations
+
+| File | Purpose |
+|---|---|
+| `/etc/dokploy/traefik/traefik.yml` | Main Traefik config (entrypoints, cert resolver, providers) |
+| `/etc/dokploy/traefik/dynamic/aipoweredcommunity.yml` | Route rules for AI Powered Community |
+| `/etc/dokploy/traefik/dynamic/acme.json` | SSL certificates |
+
+## Current Route Config
+
+```bash
+cat /etc/dokploy/traefik/dynamic/aipoweredcommunity.yml
+```
+
+Routes `aipoweredcommunity.pro` → `http://145.79.0.166:7000` (Docker container) with automatic Let's Encrypt SSL.
+
+## Useful Traefik Commands
+
+```bash
+# List all routers
+curl -s http://localhost:8080/api/http/routers | python3 -c "
+import sys, json
+data = json.load(sys.stdin)
+for r in data:
+    print(f'{r[\"name\"]:45s} {\", \".join(r.get(\"entryPoints\",[])):15s} -> {r.get(\"service\",\"?\")}  [{r.get(\"status\",\"?\")}]')
+"
+
+# View Traefik logs
+docker logs dokploy-traefik --tail 50
+
+# Check SSL cert
+echo | openssl s_client -connect aipoweredcommunity.pro:443 -servername aipoweredcommunity.pro 2>/dev/null | openssl x509 -noout -issuer -subject -dates
+```

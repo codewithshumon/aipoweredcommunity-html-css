@@ -1071,22 +1071,25 @@ section {
 /* Hero Section Enhanced */
 .hero {
     position: relative;
-    height: 600px;
+    height: 500px;
     display: flex;
     align-items: center;
     background: transparent !important;
-    overflow: hidden;
-    padding-top: 150px;
+    overflow: visible;
+    padding: 150px 0 0 0;
+    margin-bottom: 20px;
 }
 
 .hero-content {
     width: 1000px;
-    height: 480px;
+    height: 400px;
     margin: 0 auto;
     text-align: center;
     position: relative;
     z-index: 1;
-    
+    background: var(--black-bg);
+    border-radius: 25px;
+    overflow: hidden;
 }
 
 .hero-title {
@@ -2794,211 +2797,9 @@ section {
             Don't get left behind – join the community that's building a new
             economy where everyone wins, not just the wealthy few.
           </p>
-
-          <!-- Scroll Down Indicator -->
-          <div class="scroll-indicator">
-            <span>Scroll Down</span>
-            <div class="mouse">
-              <div class="wheel"></div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
-
-    <!-- About Section -->
-    <section class="about" id="about">
-      <div class="container">
-        <div class="section-header animate-on-scroll">
-          <h2 class="section-title">Home of The Flourishing Economy</h2>
-          <p class="section-subtitle">
-            A blueprint for Human and AI collaborative prosperity – building an
-            economy where everyone shares in the benefits
-          </p>
-        </div>
-
-        <!-- Custom Video Player #1 -->
-        <div class="video-container animate-on-scroll">
-          <div class="apc-player" id="apcPlayer1">
-            <div class="apc-seek-flash left" id="flashLeft1">
-              <i class="fas fa-backward"></i>
-            </div>
-            <div class="apc-seek-flash right" id="flashRight1">
-              <i class="fas fa-forward"></i>
-            </div>
-            <div class="apc-spinner" id="apcSpinner1">
-              <div class="apc-spinner-ring"></div>
-            </div>
-            <video id="apcVideo1">
-              <source src="videos/one.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
-            <div class="apc-play-overlay" id="apcOverlay1">
-              <div class="apc-big-play"><i class="fas fa-play"></i></div>
-            </div>
-            <div class="apc-controls" id="apcControls1">
-              <div class="apc-progress-wrap" id="apcSeek1">
-                <div class="apc-progress-bg">
-                  <div class="apc-buffered" id="apcBuffered1"></div>
-                  <div class="apc-played" id="apcPlayed1"></div>
-                </div>
-                <div class="apc-progress-thumb" id="apcThumb1"></div>
-              </div>
-              <div class="apc-bottom">
-                <button class="apc-btn" id="apcPlayBtn1">
-                  <i class="fas fa-play" id="apcPlayIcon1"></i>
-                </button>
-                <div class="apc-volume-group">
-                  <button class="apc-btn" id="apcMuteBtn1">
-                    <i class="fas fa-volume-high" id="apcVolIcon1"></i>
-                  </button>
-                  <input
-                    type="range"
-                    class="apc-volume-slider"
-                    id="apcVol1"
-                    min="0"
-                    max="1"
-                    step="0.02"
-                    value="1"
-                  />
-                </div>
-                <div class="apc-time">
-                  <span id="apcCur1">0:00</span> /
-                  <span id="apcDur1">0:00</span>
-                </div>
-                <div class="apc-spacer"></div>
-                <button class="apc-speed" id="apcSpeedBtn1">1×</button>
-                <div class="apc-speed-menu" id="apcSpeedMenu1">
-                  <div class="apc-speed-opt" data-speed="0.5">0.5×</div>
-                  <div class="apc-speed-opt" data-speed="0.75">0.75×</div>
-                  <div class="apc-speed-opt active" data-speed="1">1×</div>
-                  <div class="apc-speed-opt" data-speed="1.25">1.25×</div>
-                  <div class="apc-speed-opt" data-speed="1.5">1.5×</div>
-                  <div class="apc-speed-opt" data-speed="2">2×</div>
-                </div>
-                <button class="apc-btn" id="apcFsBtn1">
-                  <i class="fas fa-expand" id="apcFsIcon1"></i>
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Affiliates Program Section -->
-    <section class="affiliates" id="affiliates">
-      <div class="container">
-        <div class="affiliates-header">
-          <h2 class="section-title">The Flourishing Affiliates Program</h2>
-        </div>
-
-        <div class="affiliates-content">
-          <div class="affiliates-benefits animate-on-scroll">
-            <div class="benefit-card animate-on-scroll">
-              <h3>Turnkey Marketing Program</h3>
-              <p>
-                The AI Powered Community, a non-profit corporation, provides
-                every member of the Marketing Team a complete turnkey marketing
-                program. The program is completely operated by your Robo, you
-                just need to set up your Facebook account. Complete details are
-                in the affiliate section.
-              </p>
-            </div>
-
-            <div class="benefit-card animate-on-scroll">
-              <h3>Team Support is Essential</h3>
-              <p>
-                It's very important for every Marketing Affiliate to support
-                their team after they join your group. Create an email list and
-                keep in contact with your members on a weekly basis. Keep them
-                informed, they could be a very important part of any of your
-                future ventures.
-              </p>
-            </div>
-
-            <div class="benefit-card animate-on-scroll">
-              <h3>Sustainable Maximum Income</h3>
-              <p>
-                The Flourishing Economy affiliate turnkey program has a maximum
-                income cap of $4000 Monthly, after you reach the maximum, the
-                program will be terminated. To reach the maximum income of
-                $260,000 yearly you can continue the same program with the
-                addition of products to your program.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="container">
-      <!-- Custom Video Player -->
-      <div class="video-container padding-bottom-md animate-on-scroll">
-        <div class="apc-player" id="apcPlayer2">
-          <div class="apc-seek-flash left" id="flashLeft2">
-            <i class="fas fa-backward"></i>
-          </div>
-          <div class="apc-seek-flash right" id="flashRight2">
-            <i class="fas fa-forward"></i>
-          </div>
-          <div class="apc-spinner" id="apcSpinner2">
-            <div class="apc-spinner-ring"></div>
-          </div>
-          <video id="apcVideo2">
-            <source src="videos/two.mp4" type="video/mp4" />
-            Your browser does not support the video tag.
-          </video>
-          <div class="apc-play-overlay" id="apcOverlay2">
-            <div class="apc-big-play"><i class="fas fa-play"></i></div>
-          </div>
-          <div class="apc-controls" id="apcControls2">
-            <div class="apc-progress-wrap" id="apcSeek2">
-              <div class="apc-progress-bg">
-                <div class="apc-buffered" id="apcBuffered2"></div>
-                <div class="apc-played" id="apcPlayed2"></div>
-              </div>
-              <div class="apc-progress-thumb" id="apcThumb2"></div>
-            </div>
-            <div class="apc-bottom">
-              <button class="apc-btn" id="apcPlayBtn2">
-                <i class="fas fa-play" id="apcPlayIcon2"></i>
-              </button>
-              <div class="apc-volume-group">
-                <button class="apc-btn" id="apcMuteBtn2">
-                  <i class="fas fa-volume-high" id="apcVolIcon2"></i>
-                </button>
-                <input
-                  type="range"
-                  class="apc-volume-slider"
-                  id="apcVol2"
-                  min="0"
-                  max="1"
-                  step="0.02"
-                  value="1"
-                />
-              </div>
-              <div class="apc-time">
-                <span id="apcCur2">0:00</span> / <span id="apcDur2">0:00</span>
-              </div>
-              <div class="apc-spacer"></div>
-              <button class="apc-speed" id="apcSpeedBtn2">1×</button>
-              <div class="apc-speed-menu" id="apcSpeedMenu2">
-                <div class="apc-speed-opt" data-speed="0.5">0.5×</div>
-                <div class="apc-speed-opt" data-speed="0.75">0.75×</div>
-                <div class="apc-speed-opt active" data-speed="1">1×</div>
-                <div class="apc-speed-opt" data-speed="1.25">1.25×</div>
-                <div class="apc-speed-opt" data-speed="1.5">1.5×</div>
-                <div class="apc-speed-opt" data-speed="2">2×</div>
-              </div>
-              <button class="apc-btn" id="apcFsBtn2">
-                <i class="fas fa-expand" id="apcFsIcon2"></i>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
 
     <section class="container">
       <div class="padding-top-sm padding-bottom-xs">
@@ -3263,17 +3064,6 @@ window.addEventListener('scroll', () => {
     }
 });
 
-// Scroll indicator click to scroll down
-const scrollIndicator = document.querySelector('.scroll-indicator');
-if (scrollIndicator) {
-    scrollIndicator.addEventListener('click', () => {
-        const aboutSection = document.getElementById('about');
-        if (aboutSection) {
-            const offsetTop = aboutSection.offsetTop - 80;
-            window.scrollTo({ top: offsetTop, behavior: 'smooth' });
-        }
-    });
-}
 
 
 function initialisePlayer(suffix) {
@@ -3496,9 +3286,7 @@ function initialisePlayer(suffix) {
     video.addEventListener('canplay', () => spinner.classList.remove('visible'));
 }
 
-// Initialise both player instances
-initialisePlayer('1');
-initialisePlayer('2');
+// Initialise video player
 initialisePlayer('3');
     </script>
   </body>
